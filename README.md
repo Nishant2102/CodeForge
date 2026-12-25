@@ -1,6 +1,6 @@
 # 🛠️ CodeForge
 
-**CodeForge** is an AI-powered software agent that transforms natural language requests into complete, working projects. Built on [LangGraph](https://github.com/langchain-ai/langgraph), it operates like a multi-agent development team, tackling complex tasks by using real-world developer workflows to create projects file by file.
+**CodeForge** is an AI-powered software agent that transforms natural language requests into draft projects. Built on [LangGraph](https://github.com/langchain-ai/langgraph), it operates like a multi-agent development team, tackling complex tasks by using real-world developer workflows to create projects file by file.
 
 ---
 
@@ -8,7 +8,7 @@
 
 * **Multi-Agent System:** Employs a specialized team of AI agents for planning, architecture, and coding.
 * **Developer Workflow:** Mimics a human development process, from high-level planning to file-specific implementation.
-* **End-to-End Generation:** Delivers a complete, functional project from a single prompt, ready to run.
+* **End-to-End Generation:** Writes a draft project for local review and testing.
 
 ---
 
@@ -63,6 +63,10 @@ CodeForge's core power comes from its three specialized agents, each handling a 
     ```
 
 ---
+
+### Review generated files
+
+Run from the repository root in a disposable working directory. The coding tools write under generated_project/. Back up previous output before another run. Review generated code and dependencies before executing them. Prompts are sent to Groq and require access to the configured model.
 
 ### 🧪 Example Prompts
 

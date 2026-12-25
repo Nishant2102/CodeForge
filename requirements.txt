@@ -1,0 +1,6 @@
+langchain>=0.3.27,<0.4
+langchain-core>=0.3.75,<0.4
+langchain-groq>=0.3.7,<0.4
+langgraph>=0.6.6,<0.7
+pydantic>=2.7,<3
+python-dotenv>=1,<2
